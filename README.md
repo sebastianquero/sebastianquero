@@ -8,4 +8,4 @@ Construyo y mantengo sistemas web para clientes: portales de venta, paneles de a
 **Integraciones:** Transbank Webpay · Cloudflare · APIs REST
 **Hosting:** Hostinger · Linux · CMS
 
-**Contacto:** [contacto@bioweb.cl] · [LinkedIn](https://linkedin.com/in/tu-usuario)
+**Contacto:** [contacto@bioweb.cl] · [LinkedIn](https://www.linkedin.com/in/sebastianquero/)
